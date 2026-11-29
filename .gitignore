@@ -1,3 +1,4 @@
 /dist/
+/_metadata/
 __pycache__/
 *.pyc

@@ -8,7 +8,7 @@ from zipfile import ZipFile, ZipInfo
 
 
 ROOT = Path(__file__).resolve().parents[1]
-INSTALL_FILES = ("manifest.json", "recover.js", "LICENSE", "README.md")
+INSTALL_FILES = ("manifest.json", "rules.json", "LICENSE", "README.md")
 SOURCE_FILES = INSTALL_FILES + (
     ".gitattributes",
     ".gitignore",

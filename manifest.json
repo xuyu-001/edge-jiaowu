@@ -1,13 +1,13 @@
 {
   "manifest_version": 3,
   "name": "江西水利电力大学教务入口",
-  "version": "1.0.1",
-  "description": "教务系统的统一认证返回页出现 404 时，自动在当前标签页打开教务系统学生主页。",
-  "content_scripts": [
-    {
-      "matches": ["https://jiaowu.juwp.edu.cn/sso.jsp*"],
-      "js": ["recover.js"],
-      "run_at": "document_end"
-    }
-  ]
+  "version": "1.1.0",
+  "description": "将教务系统的统一认证回调送到学校提供该服务的 HTTPS 端口，由学校完成登录。",
+  "permissions": ["declarativeNetRequestWithHostAccess"],
+  "host_permissions": ["https://jiaowu.juwp.edu.cn/*"],
+  "declarative_net_request": {
+    "rule_resources": [
+      {"id": "school_sso", "enabled": true, "path": "rules.json"}
+    ]
+  }
 }

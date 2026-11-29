@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {"transform": {"port": "81"}}
+    },
+    "condition": {
+      "regexFilter": "^https://jiaowu[.]juwp[.]edu[.]cn/sso[.]jsp([?]ticket=[^&]+)?$",
+      "isUrlFilterCaseSensitive": true,
+      "requestMethods": ["get"],
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "action": {
+      "type": "redirect",
+      "redirect": {"url": "https://jiaowu.juwp.edu.cn:81/sso.jsp"}
+    },
+    "condition": {
+      "urlFilter": "|https://jiaowu.juwp.edu.cn:81/|",
+      "initiatorDomains": ["portal.juwp.edu.cn"],
+      "requestMethods": ["get"],
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]
