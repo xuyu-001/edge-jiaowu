@@ -13,5 +13,5 @@
 
   // Drop the failed callback's query before replacing the history entry.
   history.replaceState(null, "", "/sso.jsp");
-  location.replace("https://jiaowu.juwp.edu.cn:81/");
+  location.replace("http://jiaowu.juwp.edu.cn:8080/jsxsd/framework/xsMainV.htmlx");
 })();
